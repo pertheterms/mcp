@@ -1,5 +1,7 @@
 # PerTheTerms MCP Server (Canada)
 
+[![mcptry](https://mcptry.com/badge/com.pertheterms/canadian-finance)](https://mcptry.com/servers/com.pertheterms/canadian-finance)
+
 Remote Model Context Protocol (MCP) server exposing verified Canadian personal-finance data, deterministic rewards/tax calculators, and optional OAuth 2.1 wallet access.
 
 - **Server version:** `1.0.2`
