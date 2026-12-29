@@ -3,8 +3,17 @@
   "name": "com.pertheterms/canadian-finance",
   "title": "PerTheTerms Canadian Personal Finance",
   "description": "Verified Canadian credit cards, banking, brokerages, bill pay, promos, and tax benefit tools.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://pertheterms.com",
+  "icons": [
+    {
+      "src": "https://pertheterms.com/images/brand/app-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/pertheterms/mcp",
     "source": "github"

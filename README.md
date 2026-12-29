@@ -2,8 +2,8 @@
 
 Remote Model Context Protocol (MCP) server exposing verified Canadian personal-finance data, deterministic rewards/tax calculators, and optional OAuth 2.1 wallet access.
 
-- **Server version:** `1.0.1`
-- **MCP protocol version:** `2025-03-26`
+- **Server version:** `1.0.2`
+- **MCP protocol version:** `2025-11-25` (supported: `2026-07-28`, `2025-11-25`, `2025-06-18`, `2025-03-26`, `2024-11-05`; stateless `2026-07-28` clients use `server/discover`)
 - **Public endpoint (no auth required):** `https://pertheterms.com/mcp`
 - **Personal wallet endpoint (OAuth 2.1 PKCE):** `https://pertheterms.com/mcp/personal`
 - **Generated source:** `scripts/build_mcp_public_kit.mjs` (do not hand-edit)
