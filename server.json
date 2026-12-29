@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.pertheterms/canadian-finance",
+  "title": "PerTheTerms Canadian Personal Finance",
+  "description": "Verified Canadian credit cards, banking, brokerages, bill pay, promos, and tax benefit tools.",
+  "version": "1.0.1",
+  "websiteUrl": "https://pertheterms.com",
+  "repository": {
+    "url": "https://github.com/pertheterms/mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pertheterms.com/mcp"
+    }
+  ]
+}
